@@ -46,17 +46,11 @@ GitHub only pins 6 repositories below — here is the full map of my actively ma
 | [**NodeJS-Apps-Collection**](https://github.com/Allen5288/NodeJS-Apps-Collection) | Express REST APIs and backend services — Booking API, Inventory API, MongoDB CMS, PostgreSQL & MySQL services, safe error handling, Swagger, and rate limiting | Node.js, TypeScript, Express, PostgreSQL, MongoDB |
 | [**React-Apps-Collection**](https://github.com/Allen5288/React-Apps-Collection) | React & TypeScript apps from reusable components to full-stack projects — hooks, Context, Redux state management, Tailwind CSS, Vite, and Vitest | React, TypeScript, Vite, Tailwind CSS, Vitest |
 
-<details>
-<summary><strong>More &amp; Earlier Collections</strong> (Next.js, .NET, Live Coding, Portfolio)</summary>
+### Personal Website
 
-| Repository | Highlights | Stack |
+| Site | Highlights | Access |
 | :--- | :--- | :--- |
-| [**NextJS-Apps-Collection**](https://github.com/Allen5288/NextJS-Apps-Collection) | Next.js full-stack projects including a Doctor Appointment Platform and Address Management app | Next.js, TypeScript, React |
-| [**JS-TS-HtmlCss-LiveCoding**](https://github.com/Allen5288/JS-TS-HtmlCss-LiveCoding) | Pure JavaScript/TypeScript DSA, HTML/CSS fundamentals, small frontend apps, and pair-coding exercises | JavaScript, TypeScript, HTML, CSS |
-| [**.Net-Apps-Collection**](https://github.com/Allen5288/.Net-Apps-Collection) | C# and .NET starter applications and practice projects | C#, .NET |
-| [**Allen5288.github.io**](https://github.com/Allen5288/Allen5288.github.io) | Source code for my personal portfolio and client brief builder ([allen5288.github.io](https://allen5288.github.io/)) | HTML, CSS, JavaScript |
-
-</details>
+| [**AL Life Memory**](https://al-life-memory.click/) | Personal web app for capturing life moments (travels, food, pets, and everyday memories), plus a public browser-only [**Free Tools**](https://al-life-memory.click/tools) suite (text/timestamp/JSON converters and a bilingual Australian FY2025-26 tax claimer guide) | Invite-only app · Public free tools |
 
 ---
 
