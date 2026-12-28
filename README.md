@@ -37,12 +37,13 @@ GitHub only pins 6 repositories below — here is the full map of my actively ma
 | [**Azure-Apps-Collection**](https://github.com/Allen5288/Azure-Apps-Collection) | Serverless Azure Functions builds — Async User Register API (Cosmos DB + Service Bus), Blob-triggered thumbnail pipeline, and scheduled booking reminders | Python, Azure Functions, Cosmos DB, Service Bus |
 | [**GCP-Apps-Collection**](https://github.com/Allen5288/GCP-Apps-Collection) | Event-driven GCP deployments — Cloud Functions Async User Register API with Firestore and Terraform-provisioned event-driven Cloud Run services | Python, Cloud Functions, Cloud Run, Firestore, Terraform |
 | [**Devops-Apps-Collection**](https://github.com/Allen5288/Devops-Apps-Collection) | Hands-on delivery & infrastructure practice — Docker multi-stage builds, CI/CD & DevSecOps pipelines (GitHub Actions, Jenkins, ArgoCD), Terraform, and Kubernetes | Docker, Kubernetes, Terraform, GitHub Actions, ArgoCD |
+| [**Industrial-Energy-IOT-Apps-Collection**](https://github.com/Allen5288/Industrial-Energy-IOT-Apps-Collection) | Industrial energy and IoT gateway projects with safety guardrails, Modbus/DER simulation, network-policy checks and an AI assistant gateway | Python, FastAPI, Modbus, Terraform |
 
 ### Full-Stack & Backend
 
 | Repository | Highlights | Stack |
 | :--- | :--- | :--- |
-| [**Python-Apps-Collection**](https://github.com/Allen5288/Python-Apps-Collection) | Production-style FastAPI patterns (rate limiting, project structure), Medical AI Assistant, and banking analytics with MySQL and Power BI | Python, FastAPI, MySQL, Power BI |
+| [**Python-Apps-Collection**](https://github.com/Allen5288/Python-Apps-Collection) | Production-style FastAPI guides (60+ runnable modules: rate limiting, project structure, testing), Medical AI Assistant, and banking analytics with MySQL and Power BI | Python, FastAPI, MySQL, Power BI |
 | [**NodeJS-Apps-Collection**](https://github.com/Allen5288/NodeJS-Apps-Collection) | Express REST APIs and backend services — Booking API, Inventory API, MongoDB CMS, PostgreSQL & MySQL services, safe error handling, Swagger, and rate limiting | Node.js, TypeScript, Express, PostgreSQL, MongoDB |
 | [**React-Apps-Collection**](https://github.com/Allen5288/React-Apps-Collection) | React & TypeScript apps from reusable components to full-stack projects — hooks, Context, Redux state management, Tailwind CSS, Vite, and Vitest | React, TypeScript, Vite, Tailwind CSS, Vitest |
 
